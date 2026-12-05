@@ -1,0 +1,7 @@
+{
+  "name": "gold-star-awards",
+  "version": "1.0.0",
+  "description": "Year-end team awards: nominate, vote anonymously, dramatic reveal, printable certificates.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
